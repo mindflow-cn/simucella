@@ -16,11 +16,12 @@ __pycache__/
 tmp/
 /.codex-p2-rebuild/
 /.codex-tmp/
-/.tmp_ppt_edit/
-/.tmp_ppt_v85/
-/.tmp_ppt_v85_dense/
-/.tmp_ppt_v85_p4/
-/.tmp_ppt_v85_restructure/
+
+# Local PowerPoint working directories and build output
+/.codex-p2-expand/
+/.codex-pptx-*/
+/.tmp_ppt_*/
+/ppt_build/
 
 # Private benchmark source and machine-readable result data
 assets/exp_data/
